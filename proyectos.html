@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos | Daniel Fonseca</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">DANIEL<span>.</span>FONSECA</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="proyectos.html" class="active">Proyectos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Portafolio</span>
+    <h2>Proyectos Destacados</h2>
+    <p class="lead">Filtra por categoría para revisar trabajos en hardware, diseño 3D y desarrollo de software.</p>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="esp32">ESP32 / Arduino</button>
+      <button class="filter-btn" data-filter="3d">Diseño 3D</button>
+      <button class="filter-btn" data-filter="web">Software y Negocios</button>
+    </div>
+
+    <section class="grid">
+      <div class="card" data-category="esp32">
+        <span class="tag">ESP32 / Arduino</span>
+        <h3>Monitor OLED Interactivo</h3>
+        <p>Sistema basado en ESP32-C3, pantalla SH1106 y sensor MPU6050 con punto de acceso Wi-Fi y panel web integrado.</p>
+      </div>
+      <div class="card" data-category="esp32">
+        <span class="tag">ESP32 / Arduino</span>
+        <h3>Robot Cuadrúpedo 12 Servos</h3>
+        <p>Estructura articulada controlada con módulo PCA9685, calibración angular y alimentación regulada con baterías de litio.</p>
+      </div>
+      <div class="card" data-category="3d">
+        <span class="tag">Diseño 3D</span>
+        <h3>Piezas y Litofanías a Medida</h3>
+        <p>Diseño CAD y fabricación FDM de soportes funcionales, carcasas electrónicas y figuras personalizadas.</p>
+      </div>
+      <div class="card" data-category="web">
+        <span class="tag">Software y Negocios</span>
+        <h3>Panel de Control Operativo</h3>
+        <p>Aplicación web ligera para gestión visual de inventario por cuadrantes, fechas de ingreso y cálculo automático de pesos.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Daniel Fonseca — Proyectos 3D, Electrónica y Desarrollo
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
