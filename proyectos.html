@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos | Portafolio Técnico</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">PORTAFOLIO<span>.</span>TÉCNICO</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="proyectos.html" class="active">Proyectos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="eyebrow">Evidencia de Trabajo</span>
+    <h2>Proyectos Seleccionados</h2>
+    <p class="lead">Registro de desarrollos en hardware embebido, manufactura digital y software operativo.</p>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="esp32">Sistemas Embebidos</button>
+      <button class="filter-btn" data-filter="3d">Diseño 3D</button>
+      <button class="filter-btn" data-filter="web">Software y Gestión</button>
+    </div>
+
+    <section class="grid">
+      <div class="card" data-category="esp32">
+        <span class="meta-label">Sistemas Embebidos</span>
+        <h3>Interfaz OLED con Telemetría Wi-Fi</h3>
+        <p>Implementación en ESP32-C3 con pantalla SH1106 y giroscopio MPU6050, incorporando punto de acceso propio y panel de control web integrado.</p>
+      </div>
+      <div class="card" data-category="esp32">
+        <span class="meta-label">Sistemas Embebidos</span>
+        <h3>Sistema Articulado de 12 Ejes</h3>
+        <p>Prototipo cuadrúpedo controlado mediante driver PWM PCA9685, rutinas de calibración angular y etapa de potencia regulada.</p>
+      </div>
+      <div class="card" data-category="3d">
+        <span class="meta-label">Diseño 3D</span>
+        <h3>Prototipado de Carcasas y Soportes</h3>
+        <p>Modelado CAD y fabricación FDM de piezas técnicas a medida para protección de electrónica y aplicaciones de montaje.</p>
+      </div>
+      <div class="card" data-category="web">
+        <span class="meta-label">Software y Gestión</span>
+        <h3>Aplicación de Control de Patio y Pesos</h3>
+        <p>Herramienta web para el registro ordenado de lotes por cuadrantes, control de capacidades, responsables y cálculo automático de promedios.</p>
+      </div>
+      <div class="card" data-category="web">
+        <span class="meta-label">Software y Gestión</span>
+        <h3>Utilidad de Cálculo Técnico en Python</h3>
+        <p>Aplicación de escritorio compilada para Windows que automatiza el cálculo de pesos secos y distribuciones granulométricas normalizadas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Portafolio Técnico — Diseño 3D, Sistemas Embebidos y Desarrollo de Software
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

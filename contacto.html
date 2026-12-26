@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Portafolio Técnico</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">PORTAFOLIO<span>.</span>TÉCNICO</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="eyebrow">Consultas y Proyectos</span>
+    <h2>Contacto</h2>
+    <p class="lead">Disponible para requerimientos de prototipado, automatización con microcontroladores y desarrollo de herramientas web o de escritorio.</p>
+
+    <div class="card form-card">
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Nombre o Empresa</label>
+          <input type="text" id="name" required placeholder="Ingrese su nombre u organización" />
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" required placeholder="contacto@empresa.com" />
+        </div>
+        <div class="form-group">
+          <label for="message">Descripción del requerimiento</label>
+          <textarea id="message" rows="5" required placeholder="Detalle brevemente el objetivo, alcance o consulta..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar consulta</button>
+        <p id="form-status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    Portafolio Técnico — Diseño 3D, Sistemas Embebidos y Desarrollo de Software
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
